@@ -1,16 +1,27 @@
-# React + Vite
+# 🎬 My Media App (สตูดิโอสื่อออนไลน์)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+เว็บแอปพลิเคชันสำหรับจัดการไฟล์สื่อ (วิดีโอและเสียง) ที่ประมวลผลบนฝั่งเบราว์เซอร์ของผู้ใช้ (Client-Side) 100% โดยไม่ต้องอัปโหลดไฟล์ขึ้นเซิร์ฟเวอร์ ช่วยประหยัดแบนด์วิดท์และรักษาความเป็นส่วนตัวของข้อมูลผู้ใช้สูงสุด
 
-Currently, two official plugins are available:
+## ✨ ฟีเจอร์หลัก (Features)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **✂️ ตัดวิดีโอ (Video Trimmer):** ตัดช่วงเวลาของวิดีโอที่ต้องการได้อย่างแม่นยำ
+* **🔗 รวมวิดีโอ (Video Merger):** นำไฟล์วิดีโอหลายไฟล์มาต่อกันเป็นไฟล์เดียว
+* **🔊 สังเคราะห์เสียง (Text-to-Speech):** แปลงข้อความเป็นเสียงพูดภาษาไทยและภาษาอื่นๆ รองรับการปรับความเร็วเสียง (อาศัย Web Speech API พื้นฐานของเบราว์เซอร์)
 
-## React Compiler
+## 🛠 เทคโนโลยีที่ใช้ (Tech Stack)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Frontend Framework:** [React 18](https://react.dev/)
+* **Build Tool:** [Vite](https://vitejs.dev/)
+* **Video Processing:** [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) (`@ffmpeg/ffmpeg`, `@ffmpeg/util`)
+* **Styling:** Custom CSS (Modern Card UI)
 
-## Expanding the ESLint configuration
+## 🚀 การติดตั้งและรันโปรเจกต์ (Installation & Development)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### สิ่งที่ต้องมี
+* [Node.js](https://nodejs.org/) (เวอร์ชัน 18 ขึ้นไป)
+
+### ขั้นตอนการรัน
+1. โคลนโปรเจกต์นี้ลงมาที่เครื่องของคุณ:
+   ```bash
+   git clone [https://github.com/](https://github.com/)[USERNAME]/my-media-app.git
+   cd my-media-app
